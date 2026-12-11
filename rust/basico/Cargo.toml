@@ -1,0 +1,9 @@
+[package]
+name = "basico"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+# libcore = { path = "../libcore" }
+libcore.workspace = true
+# libcore = { workspace = true }

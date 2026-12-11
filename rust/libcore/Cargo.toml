@@ -1,0 +1,15 @@
+[package]
+name = "libcore"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+crate-type = ["rlib"]  # solo rlib statico exclusivo de rust
+# name = "mi_biblioteca"
+# crate-type = ["dylib"]      # dylib dinamico exclusivo de rust
+# crate-type = ["staticlib"]  # staticlib statico universal para otros lenguages ejm c
+# crate-type = ["cdylib"]     # cdylib dinamico universal para otros lenguages ejm  c
+# crate-type = ["cdylib", "rlib"]  # ambos
+# crate-type = ["lib"]  # generará la biblioteca de la forma que considere adecuada (actualmente suele ser .rlib)
+
+[dependencies]
